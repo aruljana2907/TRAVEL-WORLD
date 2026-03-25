@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Travel world</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🌍 Global Travel Booking</h1>
+<p>Book Domestic and International Travel</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#cab">Cab</a></li>
+<li><a href="#bus">Bus</a></li>
+<li><a href="#train">Train</a></li>
+<li><a href="#flight">Flight</a></li>
+</ul>
+</nav>
+
+<section class="booking">
+
+<h2>Travel Booking Form</h2>
+
+<form>
+
+<label>From</label>
+<input type="text" placeholder="Enter departure city" required>
+
+<label>To</label>
+<input type="text" placeholder="Enter destination city" required>
+
+<label>Travel Type</label>
+<select>
+<option>Domestic</option>
+<option>International</option>
+</select>
+
+<label>Travel Mode</label>
+<select>
+<option>Cab</option>
+<option>Bus</option>
+<option>Train</option>
+<option>Flight</option>
+</select>
+
+<label>Travel Date</label>
+<input type="date">
+
+<label>Passengers</label>
+<input type="number" min="1" value="1">
+
+<input type="submit" value="Search Travel">
+
+</form>
+
+</section>
+
+<section class="services">
+
+<h2>Available Travel Services</h2>
+
+<div class="card" id="cab">
+<h3>🚖 Cab Booking</h3>
+<p>Book local and outstation cabs for comfortable travel.</p>
+</div>
+
+<div class="card" id="bus">
+<h3>🚌 Bus Booking</h3>
+<p>Find buses for intercity and long distance travel.</p>
+</div>
+
+<div class="card" id="train">
+<h3>🚆 Train Booking</h3>
+<p>Reserve seats on domestic railway routes easily.</p>
+</div>
+
+<div class="card" id="flight">
+<h3>✈ Flight Booking</h3>
+<p>Search domestic and international flights.</p>
+</div>
+
+</section>
+
+<section class="map-section">
+
+<h2>Location Map</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=india&t=&z=4&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="400"
+style="border:0;">
+</iframe>
+
+</section>
+
+<footer>
+<p>© 2026 Global Travel Booking Website</p>
+</footer>
+
+</body>
+</html>
